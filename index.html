@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Propuesta Sistema Inmobiliario | NeuroTech Soluciones</title>
+  <meta name="description" content="Propuesta de automatización para Andrea Arreceygor">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- Iconos Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            neuro: {
+              black: '#020202',
+              dark: '#0a0a0a',
+              green: '#9AFF5F',
+              blue: '#0062FF',        
+              'blue-light': '#3B82F6', 
+              glass: 'rgba(255, 255, 255, 0.03)',
+              border: 'rgba(255, 255, 255, 0.08)'
+            }
+          },
+          fontFamily: {
+            orbitron: ['Orbitron', 'sans-serif'],
+            inter: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #020202;
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .text-glow {
+      text-shadow: 0 0 20px rgba(154, 255, 95, 0.3);
+    }
+    .glass-card {
+      background: linear-gradient(180deg, rgba(20,20,20,0.8) 0%, rgba(10,10,10,0.9) 100%);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    }
+    .green-gradient-text {
+      background: linear-gradient(to right, #9AFF5F, #b4ff8a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .blue-gradient-text {
+      background: linear-gradient(to right, #0062FF, #3B82F6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-neuro-green selection:text-black flex flex-col min-h-screen">
+
+  <!-- Patrón de Fondo -->
+  <div class="fixed inset-0 z-[-1] opacity-20 pointer-events-none" 
+       style="background-image: radial-gradient(#9AFF5F 1px, transparent 1px); background-size: 50px 50px;">
+  </div>
+
+  <!-- Header -->
+  <nav class="fixed w-full z-50 glass-card border-b border-neuro-border transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="https://raw.githubusercontent.com/neurotechsoluciones-design/neurotech-assets/main/logo_%20Neurotech_soluciones.png" alt="NeuroTech Logo" class="h-10 w-auto rounded-xl">
+        <span class="font-orbitron font-bold text-xl tracking-wide">NEURO<span class="text-neuro-green">TECH</span></span>
+      </div>
+      <a href="#inversion" class="hidden md:flex bg-neuro-green text-black px-6 py-2.5 rounded-full font-semibold hover:bg-white transition-all shadow-[0_0_20px_rgba(154,255,95,0.3)] hover:shadow-[0_0_25px_rgba(255,255,255,0.5)] transform hover:-translate-y-0.5">
+        Ver Inversión
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <!-- Se elimina el px-6 de esta sección para que la imagen pueda tocar los bordes -->
+  <section class="pt-32 pb-20 md:pt-48 md:pb-32 relative flex-grow">
+    <!-- Glow effects -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-neuro-blue rounded-full mix-blend-screen filter blur-[120px] opacity-20 animate-pulse"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neuro-green rounded-full mix-blend-screen filter blur-[120px] opacity-10"></div>
+    
+    <!-- Imagen Hero abarcando el 100% del ancho (fuera de contenedores con margen) -->
+    <div class="w-full relative z-10 mb-12">
+      <!-- Se eliminó rounded-3xl para que el borde se fusione con la pantalla en móviles -->
+      <img src="https://raw.githubusercontent.com/neurotechsoluciones-design/neurotech-assets/main/logo_neurotech_hero.png" alt="NeuroTech Banner" class="w-full h-auto object-cover shadow-[0_0_40px_rgba(0,98,255,0.2)] border border-neuro-border/50">
+    </div>
+
+    <!-- Se aplica px-6 únicamente a la caja del texto para mantener márgenes y lectura responsive -->
+    <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+      <div class="max-w-4xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-neuro-green/30 bg-neuro-green/5 text-neuro-green text-sm font-medium mb-8">
+          <span class="w-2 h-2 rounded-full bg-neuro-green animate-ping"></span>
+          Propuesta de Automatización
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-orbitron font-bold leading-tight mb-6">
+          Sistema de Gestión Integral para <br>
+          <span class="blue-gradient-text">Andrea Arreceygor</span>
+        </h1>
+        
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto font-light">
+          Un sistema inteligente diseñado para liberar tu tiempo: automatiza el cálculo de alquileres, controla los pagos de servicios y se comunica con tus inquilinos por ti.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Funcionalidades (Qué recibe el cliente) -->
+  <section class="py-20 bg-neuro-dark relative border-t border-neuro-border">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-orbitron font-bold mb-4">¿Qué hará el sistema por ti?</h2>
+        <p class="text-gray-400">Todo tu negocio inmobiliario centralizado y automatizado.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Módulo 1 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-blue/10 flex items-center justify-center mb-6 group-hover:bg-neuro-blue/20 transition-colors">
+            <i data-lucide="building" class="text-neuro-blue w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Gestión de Contratos</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Ten a un clic la ficha completa de cada propiedad, inquilino y garante. El sistema controla exactamente las fechas de inicio y fin de cada contrato para que nada se te pase.
+          </p>
+        </div>
+
+        <!-- Módulo 2 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-green/10 flex items-center justify-center mb-6 group-hover:bg-neuro-green/20 transition-colors">
+            <i data-lucide="calculator" class="text-neuro-green w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Calculadora de Aumentos</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Olvídate de hacer cuentas manuales. El sistema proyecta los aumentos automáticamente (por IPC u otro índice) en la frecuencia que decidas: semestral, cuatrimestral o trimestral.
+          </p>
+        </div>
+
+        <!-- Módulo 3 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-blue/10 flex items-center justify-center mb-6 group-hover:bg-neuro-blue/20 transition-colors">
+            <i data-lucide="bell-ring" class="text-neuro-blue w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Control de Seguros y Servicios</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Recibe alertas antes de que venzan las pólizas de incendio. Lleva el seguimiento exacto de quién pagó Luz, Gas, Agua, Expensas y el ATM inmobiliario (Mendoza).
+          </p>
+        </div>
+
+        <!-- Módulo 4 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-green/10 flex items-center justify-center mb-6 group-hover:bg-neuro-green/20 transition-colors">
+            <i data-lucide="wallet" class="text-neuro-green w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Seguimiento de Pagos</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Visualiza en tiempo real quién está "Al día", quién "Debe Intereses" y gestiona solicitudes de pago por Mercado Pago o cobros especiales en dólares y cuotas.
+          </p>
+        </div>
+
+        <!-- Módulo 5 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-blue/10 flex items-center justify-center mb-6 group-hover:bg-neuro-blue/20 transition-colors">
+            <i data-lucide="message-square" class="text-neuro-blue w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Avisos por WhatsApp</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            El sistema enviará automáticamente mensajes a tus inquilinos recordando la fecha de pago, el monto actualizado a abonar y comprobantes de recepción.
+          </p>
+        </div>
+
+        <!-- Módulo 6 -->
+        <div class="glass-card p-8 rounded-2xl hover:border-neuro-green/30 transition-colors group">
+          <div class="w-12 h-12 rounded-xl bg-neuro-green/10 flex items-center justify-center mb-6 group-hover:bg-neuro-green/20 transition-colors">
+            <i data-lucide="calendar-check" class="text-neuro-green w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Agenda Inteligente</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Organiza tu día a día con un calendario integrado para agendar firmas de contratos, muestras de propiedades o entregas de llaves sin superposiciones.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Inversión -->
+  <section id="inversion" class="py-20 relative">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-orbitron font-bold mb-4">Presupuesto y Modalidad</h2>
+        <p class="text-gray-400">Inversión clara en dos etapas simples.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 items-stretch">
+        <!-- Fase 1 -->
+        <div class="glass-card rounded-3xl p-8 relative overflow-hidden border border-neuro-blue/30 flex flex-col">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-neuro-blue/10 rounded-bl-full"></div>
+          
+          <div class="inline-block bg-neuro-blue/20 text-neuro-blue px-3 py-1 rounded-full text-sm font-semibold mb-6 w-max">
+            FASE 1
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Desarrollo e Instalación</h3>
+          <p class="text-gray-400 text-sm mb-6">Puesta en marcha del sistema a tu medida.</p>
+          
+          <div class="text-4xl font-orbitron font-bold mb-6">
+            $180.000 <span class="text-lg text-gray-500 font-inter font-normal">ARS</span>
+          </div>
+
+          <ul class="space-y-4 mb-8 flex-grow">
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-blue w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Construcción de todos los módulos mencionados.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-blue w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Configuración del envío de mensajes de WhatsApp.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-blue w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Capacitación completa para aprender a usarlo.</span>
+            </li>
+          </ul>
+
+          <div class="p-4 rounded-xl bg-neuro-blue/10 border border-neuro-blue/20 text-center">
+            <p class="text-sm font-semibold text-neuro-blue-light">Financiado en 3 cuotas fijas.</p>
+          </div>
+        </div>
+
+        <!-- Fase 2 -->
+        <div class="glass-card rounded-3xl p-8 relative overflow-hidden border border-neuro-green/30 flex flex-col">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-neuro-green/10 rounded-bl-full"></div>
+          
+          <div class="inline-block bg-neuro-green/20 text-neuro-green px-3 py-1 rounded-full text-sm font-semibold mb-6 w-max">
+            FASE 2
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Mantenimiento y Soporte</h3>
+          <p class="text-gray-400 text-sm mb-6">Para que todo funcione de forma ininterrumpida.</p>
+          
+          <div class="text-4xl font-orbitron font-bold mb-6">
+            $20.000 <span class="text-lg text-gray-500 font-inter font-normal">ARS / mes</span>
+          </div>
+
+          <ul class="space-y-4 mb-8 flex-grow">
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-green w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Soporte técnico directo ante cualquier duda.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-green w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Mantenimiento de la conexión con WhatsApp.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check" class="text-neuro-green w-5 h-5 flex-shrink-0 mt-0.5"></i>
+              <span class="text-sm text-gray-300">Alojamiento de la información segura en la nube.</span>
+            </li>
+          </ul>
+
+          <div class="p-4 rounded-xl bg-neuro-green/10 border border-neuro-green/20 text-center">
+            <p class="text-sm font-semibold text-neuro-green">Comienza solo tras entregar el sistema funcionando.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Botones de Acción -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mt-12">
+        <a href="https://wa.me/5492604087086?text=Hola,%20quiero%20aceptar%20la%20propuesta%20del%20sistema%20inmobiliario." target="_blank" class="bg-neuro-green text-black px-8 py-4 rounded-full font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(154,255,95,0.3)] hover:shadow-[0_0_25px_rgba(255,255,255,0.5)] transform hover:-translate-y-1 flex items-center justify-center gap-2">
+          <i data-lucide="check-circle" class="w-5 h-5"></i> Aceptar Propuesta
+        </a>
+        <a href="https://wa.me/5492604087086?text=Hola,%20tengo%20algunas%20dudas%20sobre%20la%20propuesta%20del%20sistema%20inmobiliario." target="_blank" class="glass-card text-white px-8 py-4 rounded-full font-bold hover:border-neuro-blue transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 border border-neuro-border">
+          <i data-lucide="help-circle" class="text-neuro-blue w-5 h-5"></i> Tengo dudas
+        </a>
+      </div>
+
+      <div class="text-center mt-10">
+        <p class="text-xs text-gray-500 italic">* Propuesta válida por 15 días: Desde el 3 de Marzo de 2026 hasta el 18 de Marzo de 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA y Footer -->
+  <footer class="border-t border-neuro-border bg-neuro-dark mt-auto">
+    <div class="max-w-7xl mx-auto px-6 py-12 flex flex-col items-center justify-center">
+      
+      <img src="https://raw.githubusercontent.com/neurotechsoluciones-design/neurotech-assets/main/logo_%20Neurotech_soluciones.png" alt="NeuroTech Soluciones" class="w-32 md:w-48 mb-4 rounded-2xl drop-shadow-[0_0_20px_rgba(0,98,255,0.3)] hover:scale-105 transition-transform duration-300">
+      <p class="text-gray-400 text-sm mb-8 tracking-widest uppercase font-semibold">Soluciones Inteligentes</p>
+
+      <!-- Redes -->
+      <div class="flex gap-8 mb-12">
+        <a href="https://wa.me/5492604087086" target="_blank" class="group flex flex-col items-center gap-2 transition-transform duration-300 hover:-translate-y-2">
+            <img src="https://img.icons8.com/color/96/whatsapp--v1.png" width="32" class="md:w-[40px]" alt="WhatsApp" class="drop-shadow-lg">
+            <span class="text-[9px] md:text-[10px] font-orbitron text-gray-500 group-hover:text-neuro-green transition-colors">WhatsApp</span>
+        </a>
+        <a href="https://www.instagram.com/neurotech.soluciones/" target="_blank" class="group flex flex-col items-center gap-2 transition-transform duration-300 hover:-translate-y-2">
+             <img src="https://img.icons8.com/color/96/instagram-new--v1.png" width="32" class="md:w-[40px]" alt="Instagram" class="drop-shadow-lg">
+             <span class="text-[9px] md:text-[10px] font-orbitron text-gray-500 group-hover:text-[#E1306C] transition-colors">Instagram</span>
+        </a>
+        <a href="https://www.youtube.com/@neurotech-soluciones" target="_blank" class="group flex flex-col items-center gap-2 transition-transform duration-300 hover:-translate-y-2">
+            <img src="https://img.icons8.com/color/96/youtube-play.png" width="32" class="md:w-[40px]" alt="YouTube" class="drop-shadow-lg">
+            <span class="text-[9px] md:text-[10px] font-orbitron text-gray-500 group-hover:text-[#FF0000] transition-colors">YouTube</span>
+        </a>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center w-full pt-8 border-t border-neuro-border/50">
+        <p class="text-gray-500 text-sm">
+          &copy; 2026 NeuroTech Soluciones. Todos los derechos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Inicializar iconos
+    lucide.createIcons();
+  </script>
+</body>
+</html>
